@@ -50,10 +50,10 @@ These are discussion comments not tied to specific lines.
 ## Processing Comments
 
 1. **Group by file**: Organize inline comments by their `path` field
-2. **Identify actionable items**: Look for:
-   - Requested changes ("please change", "should be", "fix", "update")
-   - Questions requiring answers
-   - Suggestions for improvement
+2. **Classify feedback by intent**:
+   - **Change requests** — explicit directives to modify code (e.g. "please change", "should be", "fix", "update")
+   - **Open questions** — inquiries that require investigation or clarification
+   - **Enhancement suggestions** — non-blocking recommendations for improvement
 3. **Prioritize**: Address blocking comments (from CHANGES_REQUESTED reviews) first
 
 ## Acting on Feedback
